@@ -1,0 +1,14 @@
+C:\Users\mgreh\Downloads\.netPz\Pz1\bin\Debug\net9.0\Pz1.exe
+C:\Users\mgreh\Downloads\.netPz\Pz1\bin\Debug\net9.0\Pz1.deps.json
+C:\Users\mgreh\Downloads\.netPz\Pz1\bin\Debug\net9.0\Pz1.runtimeconfig.json
+C:\Users\mgreh\Downloads\.netPz\Pz1\bin\Debug\net9.0\Pz1.dll
+C:\Users\mgreh\Downloads\.netPz\Pz1\bin\Debug\net9.0\Pz1.pdb
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\Pz1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\Pz1.AssemblyInfoInputs.cache
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\Pz1.AssemblyInfo.cs
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\Pz1.csproj.CoreCompileInputs.cache
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\Pz1.dll
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\refint\Pz1.dll
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\Pz1.pdb
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\Pz1.genruntimeconfig.cache
+C:\Users\mgreh\Downloads\.netPz\Pz1\obj\Debug\net9.0\ref\Pz1.dll
